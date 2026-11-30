@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:49+0000\n"
+"POT-Creation-Date: 2026-11-30 00:56+0000\n"
 "PO-Revision-Date: 2011-11-26 15:12+0400\n"
 "Last-Translator: Ainur Shakirov <ainur.shakirov.tt@gmail.com>\n"
 "Language-Team: Tatar <>\n"
@@ -35,7 +35,7 @@ msgstr "&Тавышны уйнату"
 msgid "Show a message in a &popup"
 msgstr "Калкымда хәбәрне күрсәтү"
 
-#: knotifyconfigwidget.cpp:117
+#: knotifyconfigwidget.cpp:125
 #, kde-format
 msgid "Configure Notifications"
 msgstr "Белдерүләрне көйләү"

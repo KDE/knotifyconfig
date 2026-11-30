@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:49+0000\n"
+"POT-Creation-Date: 2026-11-30 00:56+0000\n"
 "PO-Revision-Date: 2012-06-27 10:04+0700\n"
 "Last-Translator: Khoem Sokhem <khoemsokhem@khmeros.info>\n"
 "Language-Team: Khmer\n"
@@ -34,7 +34,7 @@ msgstr "ចាក់​សំឡេង"
 msgid "Show a message in a &popup"
 msgstr "បង្ហាញ​សារ​នៅ​ក្នុង​បង្អួច​លេចឡើង"
 
-#: knotifyconfigwidget.cpp:117
+#: knotifyconfigwidget.cpp:125
 #, kde-format
 msgid "Configure Notifications"
 msgstr "កំណត់​រចនា​សម្ព័ន្ធ​ការ​ជូនដំណឹង"
