@@ -32,10 +32,10 @@ public:
     void save(KNotifyConfigElement *config);
 Q_SIGNALS:
     void changed();
-private Q_SLOTS:
-    void slotPlay();
 
 private:
+    void slotPlay();
+
     Ui::KNotifyConfigActionsWidgetBase m_ui;
 #if HAVE_CANBERRA
     ca_context *m_context = nullptr;

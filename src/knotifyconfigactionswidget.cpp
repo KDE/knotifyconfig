@@ -37,10 +37,10 @@ KNotifyConfigActionsWidget::KNotifyConfigActionsWidget(QWidget *parent)
     m_ui.Sound_check->setIcon(QIcon::fromTheme(QStringLiteral("media-playback-start")));
     m_ui.Popup_check->setIcon(QIcon::fromTheme(QStringLiteral("dialog-information")));
 
-    connect(m_ui.Sound_check, SIGNAL(toggled(bool)), this, SIGNAL(changed()));
-    connect(m_ui.Popup_check, SIGNAL(toggled(bool)), this, SIGNAL(changed()));
-    connect(m_ui.Sound_select, SIGNAL(textChanged(QString)), this, SIGNAL(changed()));
-    connect(m_ui.Sound_play, SIGNAL(clicked()), this, SLOT(slotPlay()));
+    connect(m_ui.Sound_check, &QCheckBox::toggled, this, &KNotifyConfigActionsWidget::changed);
+    connect(m_ui.Popup_check, &QCheckBox::toggled, this, &KNotifyConfigActionsWidget::changed);
+    connect(m_ui.Sound_select, &KUrlRequester::textChanged, this, &KNotifyConfigActionsWidget::changed);
+    connect(m_ui.Sound_play, &QToolButton::clicked, this, &KNotifyConfigActionsWidget::slotPlay);
 }
 
 KNotifyConfigActionsWidget::~KNotifyConfigActionsWidget()
